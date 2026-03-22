@@ -1,0 +1,192 @@
+/* استيراد الخط */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap');
+
+/* إعدادات عامة */
+* {
+    font-family: 'Cairo', sans-serif;
+}
+
+/* Gradient Classes */
+.gradient-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.gradient-orange {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 50%, #ff8a00 100%);
+}
+
+.gradient-purple {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Hero Background with Pattern */
+.hero-bg {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%23333" width="1200" height="800"/><g fill="%23555"><circle cx="200" cy="200" r="50"/><circle cx="400" cy="300" r="30"/><circle cx="600" cy="150" r="40"/><circle cx="800" cy="250" r="35"/><circle cx="1000" cy="200" r="45"/></g></svg>');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Product Cards Animation */
+.product-card {
+    transition: all 0.3s ease;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.product-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* WhatsApp Floating Button */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    left: 40px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    animation: pulse-green 2s infinite;
+}
+
+.whatsapp-float:hover {
+    background-color: #128c7e;
+    transform: scale(1.1);
+}
+
+@keyframes pulse-green {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Section Titles */
+.section-title {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 4px;
+    background: linear-gradient(90deg, #ff8a00, #e52e71);
+    bottom: -10px;
+    left: 25%;
+    border-radius: 2px;
+}
+
+/* Laser Pattern Overlay */
+.laser-pattern {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="laser" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 10,-2.5 L -2.5,10 M 0,20 L 20,0 M 5,20 L 20,5" stroke="%23ff8a00" stroke-width="0.5" opacity="0.3"/></pattern></defs><rect width="100" height="100" fill="url(%23laser)"/></svg>');
+}
+
+/* Navigation Links */
+.nav-link {
+    padding: 1rem 0.5rem;
+    color: #6b7280;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #f97316;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 10px;
+    right: 0;
+    background-color: #f97316;
+    transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Mobile Menu Transition */
+.mobile-menu {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Gallery Hover Effect */
+.group:hover .group-hover\:opacity-100 {
+    opacity: 1;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#ff8a00, #764ba2);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(#f97316, #667eea);
+}
+
+/* Form Focus Styles */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    ring: 2px;
+    ring-color: #fdba74;
+}
+
+/* Button Hover Effects */
+button:hover,
+a.bg-orange-500:hover,
+a.bg-green-500:hover {
+    transform: translateY(-2px);
+}
+
+/* Footer Links */
+footer a {
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #f97316;
+}
